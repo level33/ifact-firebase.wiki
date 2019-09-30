@@ -17,3 +17,12 @@ Proposed list of JS Frameworks for hybrid mobile application:
 * https://www.meteor.com/
 * http://goratchet.com/
 
+
+## Web fonts
+
+* https://fonts.google.com/
+* https://www.fontsquirrel.com/
+* https://speckyboy.com/free-web-fonts/
+* https://edgewebfonts.adobe.com/index
+
+
